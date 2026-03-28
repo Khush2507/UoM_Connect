@@ -1,0 +1,56 @@
+node_modules/
+dist/
+.angular/
+*.log
+.DS_Store
+
+# Environment variables and secrets
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+uom_connect.db
+
+# Temporary and cache files
+*.bak
+.cache/
+temp/
+tmp/
+
+# API keys and credentials (if accidentally included)
+**/config/*.json
+**/secrets/**
+**/.secrets/**
+config.secrets.json
+secrets.json
+
+# Build outputs
+build/
+out/
+
+# Dependencies lock files (optional - uncomment if needed)
+# package-lock.json
+# yarn.lock
+
+# System and IDE
+.vscode/settings.json
+.vscode/launch.json

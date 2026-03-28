@@ -1,0 +1,16 @@
+{
+  "name": "uom-connect",
+  "short_name": "UoM",
+  "theme_color": "#0D3058",
+  "background_color": "#ffffff",
+  "start_url": "/",
+  "display": "standalone",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/assets/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
